@@ -2,7 +2,7 @@
 
 Sophomore engineering student at **Ain Shams University (ASUFE)** building offline-first software, Docker/Bash automation, embedded AVR systems, and CLI security tools.
 
-**[Portfolio](https://0xCyb3rM.github.io/)** · **[Codeforces](https://codeforces.com/profile/0xCyb3rM)** · **[Email](mailto:mymedlio@gmail.com)**
+**[Portfolio](https://0xCyb3rM.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/0xcyb3rm/)** · **[Codeforces](https://codeforces.com/profile/0xCyb3rM)** · **[Email](mailto:mymedlio@gmail.com)**
 
 ---
 
